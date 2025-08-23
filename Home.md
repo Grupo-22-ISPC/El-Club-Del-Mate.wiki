@@ -23,9 +23,9 @@ Este es un **sitio web estático** desarrollado como parte del Proyecto Integrad
 ---
 
 ## 👥 Equipo
-- **Product Owner (PO):** Agustina  
-- **Scrum Master:** Gastón  
-- **Developers:** Kevin, Gerardo, Martín  
+- **Product Owner (PO):**  Catalas  
+- **Scrum Master:** Alonso
+- **Developers:**  Vijarra, Torres, Lorea Tannfeld
 
 ---
 

@@ -63,8 +63,8 @@ El Club del Mate será una plataforma web que combina tienda online + espacio cu
 ### 🔹 Sprint 0 – Documentación y Preparación
 | US   | Tarea (TK)                                                                 | Responsable | Estado   |
 |------|----------------------------------------------------------------------------|-------------|----------|
-| US01 | TK01: Redacción documento IEEE 830 (Introducción, Alcance, RF/RNF)         | Agustina    | En Curso |
-| US01 | TK02: Creación de README.md en GitHub                                      | Kevin       | En Curso |
+| US01 | TK01: Redacción documento IEEE 830 (Introducción, Alcance, RF/RNF)         | Agustina    | Echo |
+| US01 | TK02: Creación de README.md en GitHub                                      | Kevin       | Echo |
 | US01 | TK03: Diagramas (DER y Clases)                                             | Gerardo     | En Curso |
 | US01 | TK04: Configuración repositorio y ramas (main, develop, feature/…)         | Martín      | En Curso |
 | US01 | TK05: Organización del Product Backlog y Sprint Backlog en la Wiki/Kanban  | Gastón      | En Curso |

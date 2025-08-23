@@ -111,7 +111,6 @@ Este es un **sitio web estático** desarrollado como parte del Proyecto Integrad
 
 ## 📄 Documentación
 - [IEEE 830 – Especificación de Requisitos de Software](https://docs.google.com/document/d/18mxs_G_R2EQWllAvJqpyUc8nmDZWfDuqXhMY6I2GZLU/edit?tab=t.0)  
-- [README.md del Proyecto](link al repo principal)  
 
 ---
 

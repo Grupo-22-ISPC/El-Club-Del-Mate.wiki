@@ -28,5 +28,5 @@ Este es un **sitio web estático** desarrollado como parte del Proyecto Integrad
 - **Developers:** Kevin, Gerardo, Martín  
 
 
-*[[## 📌 Metodología Scrum]]
+- *[[ 📌 Metodología Scrum]]
 

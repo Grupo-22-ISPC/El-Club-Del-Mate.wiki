@@ -15,7 +15,7 @@ El Club del Mate será una plataforma web que combina tienda online + espacio cu
 - Aprender la historia, tradiciones y curiosidades del mate.
 - Comprar productos relacionados (mates, bombillas, termos, yerba, accesorios).
 - Practicar y mejorar con tutoriales y guías para cebar el mate de forma correcta.
-. Conectar con otros amantes del mate en una comunidad activa.
+- Conectar con otros amantes del mate en una comunidad activa.
 
 ---
 

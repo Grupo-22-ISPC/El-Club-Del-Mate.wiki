@@ -23,9 +23,14 @@ Este es un **sitio web estático** desarrollado como parte del Proyecto Integrad
 ---
 
 ## 👥 Equipo
-- **Product Owner (PO):**  Catalas  
-- **Scrum Master:** Alonso
-- **Developers:**  Vijarra, Torres, Lorea Tannfeld
+- **Product Owner (PO):**  Luis Gerardo Catalas
+- **Scrum Master:** Luis Gastón Alonso
+- **Developers:** 
+  - Martin Abel Vijarra
+  - Luis Gerardo Catalas
+  - Emilce Agustina Torres
+  - Luis Gastón Alonso
+  - Kevin Cristofer Lorea Tannfeld
 
 ---
 

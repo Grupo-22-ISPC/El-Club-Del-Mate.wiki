@@ -101,7 +101,7 @@ El Club del Mate será una plataforma web que combina tienda online + espacio cu
 
 ## 📊 Diagramas
 - **DER (Entidad-Relación):** [Link Canva/Figma]  
-- **Diagrama de Clases:** [Link Canva/Figma]  
+- **Diagrama de Clases:** [[Link Canva/Figma](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/UML.png)]  
 - **Prototipo visual:** [Link Canva/Figma del diseño del sitio]  
 
 ---

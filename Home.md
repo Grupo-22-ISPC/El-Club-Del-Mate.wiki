@@ -100,8 +100,8 @@ El Club del Mate será una plataforma web que combina tienda online + espacio cu
 ---
 
 ## 📊 Diagramas
-- **DER (Entidad-Relación):** [[Link DER] (https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/diagrams.png)]  
-- **Diagrama de Clases:** [[Link al diagrama](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/UML.png)]  
+- **DER (Entidad-Relación):** [[Link DER](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/diagrams.png)]  
+- **Diagrama de Clases:** [[Link UML](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/UML.png)]  
 
 
 ---

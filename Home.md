@@ -1,6 +1,6 @@
 # 🍵 Club de Mate – Proyecto Integrador I
 
-Bienvenidos a la Wiki del proyecto **Club de Mate**, desarrollado como parte del **Proyecto Integrador I** de la **Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales (ISPC)**.  
+Bienvenidos a la Wiki del proyecto **Club de Mate**, desarrollado como parte de la **Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales (ISPC)**.  
 
 Nuestro objetivo es construir un sitio web interactivo sobre la cultura del mate, combinando:
 - 📚 **Espacio cultural:** historia, tradiciones y curiosidades.  
@@ -35,15 +35,15 @@ Aplicamos Scrum con iteraciones cortas (**Sprints**) y roles definidos.
 ## 📆 Avances por Sprint
 - [Sprint 0 – Documentación inicial](sprint-0.md)  
 - [Sprint 1 – Maquetación inicial + Backend básico](sprint-1.md)  
-- [Sprint 2 – Multimedia y Eventos](sprint-2.md)  
-- [Sprint 3 – Formularios conectados + Noticias](sprint-3.md)  
+- [Sprint 2 - ]
+- [Sprint 3 – ]  
 
 ---
 
 ## 🗂️ Documentación del Proyecto
 - [IEEE 830 – Especificación de Requisitos](https://docs.google.com/document/d/18mxs_G_R2EQWllAvJqpyUc8nmDZWfDuqXhMY6I2GZLU/edit?tab=t.0)  
-- [DER – Diagrama Entidad Relación](link-al-der)  
-- [UML – Diagrama de Clases](link-al-uml)  
+- [DER – Diagrama Entidad Relación](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/Diagram-ER.png)  
+- [UML – Diagrama de Clases](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/Diagrama-UML.png)  
 
 ---
 

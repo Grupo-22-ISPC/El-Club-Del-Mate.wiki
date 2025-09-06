@@ -49,7 +49,6 @@ Aplicamos Scrum con iteraciones cortas (**Sprints**) y roles definidos.
 
 ## 📊 Backlog General
 - [Product Backlog](product-backlog.md)  
-- [Sprint Backlogs](sprint-backlogs.md)  
 
 ---
 

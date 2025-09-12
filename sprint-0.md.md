@@ -32,8 +32,8 @@ Dejar lista la **base del proyecto**: documentación inicial, configuración del
 ## 📂 Entregables del Sprint 0
 - Documento [IEEE 830 – Especificación de Requisitos](https://docs.google.com/document/d/18mxs_G_R2EQWllAvJqpyUc8nmDZWfDuqXhMY6I2GZLU/edit?tab=t.0).  
 - Archivo [README.md](../README.md) con introducción, objetivos y equipo.  
-- [DER – Diagrama Entidad Relación](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/Diagram-ER.png).  
-- [UML – Diagrama de Clases](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/Diagrama-UML.png).  
+- [DER – Diagrama Entidad Relación](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/diagrama_entidad_relacion.png).  
+- [UML – Diagrama de Clases](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/diagrama_clases.drawio.png).  
 - Wiki del proyecto en GitHub con Product Backlog y Sprint Backlogs.  
 
 ---

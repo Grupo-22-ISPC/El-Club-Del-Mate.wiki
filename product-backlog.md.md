@@ -1,4 +1,4 @@
-# 📌 Product Backlog – Club de Mate
+# 📋 Product Backlog – Club del Mate (Completo)
 
 El **Product Backlog** contiene todas las historias de usuario del proyecto.  
 Cada sprint selecciona un subconjunto priorizado de estas historias.  
@@ -7,21 +7,26 @@ Cada sprint selecciona un subconjunto priorizado de estas historias.
 
 ## 🎯 Historias de Usuario
 
-| ID   | Historia de Usuario                                                                 | Prioridad | Criterio de aceptación                                                                 |
-|------|-------------------------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------------|
-| US01 | Como visitante quiero ver la historia del club para conocer su origen.              | Alta      | Se muestra una página con la historia, misión y valores del club.                      |
-| US02 | Como visitante quiero ver una galería multimedia para explorar imágenes y videos.   | Media     | Se visualizan imágenes/videos en un carrusel o grilla responsive.                      |
-| US03 | Como socio quiero inscribirme en eventos para participar de las actividades.        | Alta      | El sistema guarda la inscripción en una lista de participantes.                        |
-| US04 | Como visitante quiero acceder a un formulario de contacto para enviar consultas.    | Alta      | El formulario valida datos y envía la información al backend.                          |
-| US05 | Como administrador quiero gestionar actividades y eventos (futuro).                 | Baja      | El admin puede agregar/editar/borrar eventos.                                          |
-| US06 | Como visitante quiero ver las novedades del club en una sección de noticias/blog.   | Media     | Sección con publicaciones ordenadas por fecha.                                         |
-| US07 | Como visitante quiero navegar entre al menos 3 páginas para conocer el club.        | Alta      | Existe un menú responsive con acceso a Home, Productos y Contacto.                     |
-| US08 | Como visitante quiero ver una galería de productos.                                 | Alta      | Cards con foto, nombre y descripción de cada producto.                                 |
-| US09 | Como visitante quiero enviar un mensaje desde un formulario de contacto.            | Alta      | El formulario valida campos obligatorios (nombre, email, mensaje).                     |
-| US10 | Como usuario quiero registrarme en el sistema.                                      | Alta      | El registro guarda datos en la BD (MySQL).                                             |
-| US11 | Como usuario quiero iniciar sesión.                                                 | Alta      | El login valida credenciales contra la BD.                                             |
-| US12 | Como administrador quiero listar y gestionar usuarios.                              | Media     | El admin puede cambiar rol o eliminar usuarios.                                        |
+# 📋 Product Backlog – Club del Mate (Completo)
 
+| ID    | Historia de Usuario                                                                 | Prioridad | Criterio de aceptación                                                                 |
+|-------|--------------------------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------------|
+| US01  | Como visitante quiero navegar entre páginas para conocer el club.                  | Alta      | Existe un menú responsive con acceso a Home, Productos y Contacto.                    |
+| US02  | Como visitante quiero ver una galería de productos para explorar lo que ofrece el club. | Alta      | Cards con imagen, nombre y descripción.                                               |
+| US03  | Como visitante quiero acceder a un formulario de contacto.                         | Alta      | El formulario valida campos obligatorios (nombre, email, mensaje).                    |
+| US04  | Como cliente quiero registrarme en el sistema para comprar productos.              | Alta      | Registro guarda datos en MySQL con validación de email único.                         |
+| US05  | Como cliente quiero iniciar sesión para acceder a mi perfil y pedidos.             | Alta      | Login valida credenciales en la BD.                                                   |
+| US06  | Como cliente quiero editar mi perfil.                                               | Media     | El sistema permite cambiar nombre, contraseña o dirección.                            |
+| US07  | Como cliente quiero agregar productos al carrito.                                   | Alta      | El carrito muestra listado, cantidades y total.                                       |
+| US08  | Como cliente quiero confirmar mi pedido.                                            | Alta      | El sistema guarda pedido en la BD y muestra confirmación.                             |
+| US09  | Como cliente quiero consultar mi historial de pedidos.                              | Media     | Se muestra lista con fecha, productos y estado del pedido.                            |
+| US10  | Como vendedor quiero dar de alta productos.                                         | Alta      | Se puede crear producto con nombre, precio, stock, descripción e imagen.              |
+| US11  | Como vendedor quiero editar productos.                                              | Alta      | El sistema permite modificar datos de productos existentes.                           |
+| US12  | Como vendedor quiero eliminar productos.                                            | Alta      | Se puede eliminar productos y se reflejan en el catálogo.                             |
+| US13  | Como vendedor quiero gestionar el stock de mis productos.                          | Media     | Se pueden actualizar existencias.                                                     |
+| US14  | Como administrador quiero listar usuarios.                                          | Alta      | El admin accede a la lista de todos los usuarios registrados.                         |
+| US15  | Como administrador quiero asignar roles (cliente, vendedor, admin).                | Alta      | El admin puede cambiar rol desde un panel de gestión.                                 |
+| US16  | Como administrador quiero eliminar usuarios.                                        | Alta      | El sistema elimina usuarios y los desactiva de la BD.                                 |
 ---
 
 ## 📊 Priorización

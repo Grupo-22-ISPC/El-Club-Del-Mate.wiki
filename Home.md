@@ -1,4 +1,4 @@
-# 🍵 Club de Mate – Proyecto Integrador I
+# 🍵 Club de Mate 
 
 Bienvenidos a la Wiki del proyecto **Club de Mate**, desarrollado como parte de la **Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales (ISPC)**.  
 

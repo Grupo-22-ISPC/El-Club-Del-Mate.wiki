@@ -26,7 +26,10 @@ Cada sprint selecciona un subconjunto priorizado de estas historias.
 | US13  | Como vendedor quiero gestionar el stock de mis productos.                          | Media     | Se pueden actualizar existencias.                                                     |
 | US14  | Como administrador quiero listar usuarios.                                          | Alta      | El admin accede a la lista de todos los usuarios registrados.                         |
 | US15  | Como administrador quiero asignar roles (cliente, vendedor, admin).                | Alta      | El admin puede cambiar rol desde un panel de gestión.                                 |
-| US16  | Como administrador quiero eliminar usuarios.                                        | Alta      | El sistema elimina usuarios y los desactiva de la BD.                                 |
+| US16  | Como administrador quiero eliminar usuarios.                                        | Alta      | El sistema elimina usuarios y los desactiva de la BD.
+| US17 | Como visitante quiero que los formularios validen correctamente mis datos            | Alta      | Los formularios aplican validaciones HTML5 y JavaScript (min, max, email, password).    |
+| US18 | Como cliente quiero que el formulario de contacto me permita enviar mensajes al club | Media     | El formulario se conecta a un correo definido (SMTP) y confirma al usuario el envío.    |
+| US19 | Como administrador quiero que el sitio esté publicado en GitHub Pages                | Alta      | El sitio está desplegado en GitHub Pages y es accesible públicamente.                   |                                 |
 ---
 
 ## 📊 Priorización

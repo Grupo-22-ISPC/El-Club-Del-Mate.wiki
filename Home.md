@@ -48,7 +48,7 @@ Aplicamos Scrum con iteraciones cortas (**Sprints**) y roles definidos.
 
 ## 📊 Backlog General
 - [Product Backlog](product-backlog.md)  
-- [Plantilla Historias Usuario](https://drive.google.com/file/d/1oAPsSV8bfECVlUsytC2fP9Oc-wkbzdU5/view?usp=sharing)
+- [Plantilla Historias Usuario](https://docs.google.com/spreadsheets/d/1ytKoOuDQnMsfy5dgl8qiHRj2ywk81Ny7/edit?usp=sharing&ouid=105018793136514464819&rtpof=true&sd=true)
 ---
 
 ✍️ *Esta Wiki será actualizada al finalizar cada sprint con los nuevos avances, documentación y entregables.*

@@ -33,10 +33,9 @@ Aplicamos Scrum con iteraciones cortas (**Sprints**) y roles definidos.
 ---
 
 ## 📆 Avances por Sprint
-- [Sprint 0 – Documentación inicial](sprint-0.md)  
-- [Sprint 1 – Maquetación inicial + Backend básico](sprint-1.md)  
-- [Sprint 2 - ]
-- [Sprint 3 – ]  
+- [Sprint 0 – Documentación inicial](sprint-0)  
+- [Sprint 1 – Maquetación inicial + Backend básico](sprint-1)  
+- [Sprint 2 – Construcción final del proyecto web](sprint-2)
 
 ---
 

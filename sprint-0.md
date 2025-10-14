@@ -36,6 +36,18 @@ Dejar lista la **base del proyecto**: documentación inicial, configuración del
 - [UML – Diagrama de Clases](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/diagrama_clases.drawio.png).  
 - Wiki del proyecto en GitHub con Product Backlog y Sprint Backlogs.  
 
+
+## 🗂️ Documentación del Proyecto
+- [IEEE 830 – Especificación de Requisitos](https://docs.google.com/document/d/18mxs_G_R2EQWllAvJqpyUc8nmDZWfDuqXhMY6I2GZLU/edit?tab=t.0)  
+- [DER – Diagrama Entidad Relación](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/main/back/docs/diagrama_entidad_relacion.png)  
+- [UML – Diagrama de Clases](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/develop/back/docs/Diagrama-UML.png)  
+- [Diagrama de caso de usos - horizontal](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/main/back/docs/Diagrama_caso_de_uso.png)
+- [Diagrama de caso de usos - vertical](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/main/back/docs/Diagrama_caso_de_uso_vertical.png)
+- [Casos de uso](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/main/back/docs/caso_de_uso.md)
+- [Diagrama modelo relacional](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/main/back/docs/club_del_mate_DR.png)
+- [Diagrama de clases - DOC](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/main/back/docs/diagrama-clases-doc.md)
+- [Diagrama de clases](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/main/back/docs/diagrama_de_clases.png)
+- [Diseño base de datos](https://github.com/Grupo-22-ISPC/El-Club-Del-Mate/blob/main/back/docs/diseno-base-datos-doc.md)
 ---
 
 ## ✅ Conclusión

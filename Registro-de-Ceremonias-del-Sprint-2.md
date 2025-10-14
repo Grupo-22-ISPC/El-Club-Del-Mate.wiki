@@ -45,8 +45,11 @@
 ### 🗓️ 13/10 – Sprint Review + Retrospective
 
 #### **Review (Demo)**
-- Se presentó en un video el sitio completo y funcional, desplegado en GitHub Pages.
-- Se demostró la creación y edición de productos desde el backend (por consola), la navegación fluida, las validaciones de los formularios y el envío exitoso de correos desde la página de contacto.
+- ✅ Se presentó un **video de 5 minutos** mostrando el sitio completo desplegado en GitHub Pages.
+- **Enlace al Video Demo:** [Ver la presentación del Sprint 2 aquí](https://drive.google.com/drive/folders/1oj-r_XM1qPEqzsIWGvMqbeOhBIAVMKmD?usp=sharing)
+- **Funcionalidades demostradas:**
+  - Navegación completa entre Home, Quiénes Somos, etc.
+  - Formularios de Login y Registro funcionales.
 
 #### **Retrospective (Autoevaluación)**
 - **👍 Lo bueno:** La división de tareas entre backend y frontend fue muy efectiva y permitió avanzar en paralelo. La colaboración para resolver la integración fue un punto alto.
